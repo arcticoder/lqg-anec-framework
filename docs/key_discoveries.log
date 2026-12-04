@@ -401,7 +401,7 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 [1
 
-{C:/Users/echo_/scoop/apps/miktex/current/texmfs/data/fonts/map/pdftex/pdftex.m
+{<home>/scoop/apps/miktex/current/texmfs/data/fonts/map/pdftex/pdftex.m
 ap}]
 
 [2]
@@ -442,24 +442,24 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  75i,11n,79p,439b,508s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\echo_\scoop\apps\miktex\current\texmfs/data\fonts/pk/ljfour/jknapp
-en/ec/dpi600\tcrm1095.pk><C:/Users/echo_/scoop/apps/miktex/current/texmfs/insta
-ll/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/echo_/scoop/apps/miktex/
+en/ec/dpi600\tcrm1095.pk><<home>/scoop/apps/miktex/current/texmfs/insta
+ll/fonts/type1/public/amsfonts/cm/cmbx10.pfb><<home>/scoop/apps/miktex/
 current/texmfs/install/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/echo
 _/scoop/apps/miktex/current/texmfs/install/fonts/type1/public/amsfonts/cm/cmex1
-0.pfb><C:/Users/echo_/scoop/apps/miktex/current/texmfs/install/fonts/type1/publ
-ic/amsfonts/cm/cmmi10.pfb><C:/Users/echo_/scoop/apps/miktex/current/texmfs/inst
-all/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/echo_/scoop/apps/miktex/
-current/texmfs/install/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/echo_
+0.pfb><<home>/scoop/apps/miktex/current/texmfs/install/fonts/type1/publ
+ic/amsfonts/cm/cmmi10.pfb><<home>/scoop/apps/miktex/current/texmfs/inst
+all/fonts/type1/public/amsfonts/cm/cmmi6.pfb><<home>/scoop/apps/miktex/
+current/texmfs/install/fonts/type1/public/amsfonts/cm/cmmi8.pfb><<home>
 /scoop/apps/miktex/current/texmfs/install/fonts/type1/public/amsfonts/cm/cmr10.
-pfb><C:/Users/echo_/scoop/apps/miktex/current/texmfs/install/fonts/type1/public
-/amsfonts/cm/cmr12.pfb><C:/Users/echo_/scoop/apps/miktex/current/texmfs/install
-/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/echo_/scoop/apps/miktex/cur
-rent/texmfs/install/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/echo_/sco
+pfb><<home>/scoop/apps/miktex/current/texmfs/install/fonts/type1/public
+/amsfonts/cm/cmr12.pfb><<home>/scoop/apps/miktex/current/texmfs/install
+/fonts/type1/public/amsfonts/cm/cmr17.pfb><<home>/scoop/apps/miktex/cur
+rent/texmfs/install/fonts/type1/public/amsfonts/cm/cmr6.pfb><<home>/sco
 op/apps/miktex/current/texmfs/install/fonts/type1/public/amsfonts/cm/cmr8.pfb><
-C:/Users/echo_/scoop/apps/miktex/current/texmfs/install/fonts/type1/public/amsf
-onts/cm/cmsy10.pfb><C:/Users/echo_/scoop/apps/miktex/current/texmfs/install/fon
-ts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/echo_/scoop/apps/miktex/current
-/texmfs/install/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/echo_/scoop/
+<home>/scoop/apps/miktex/current/texmfs/install/fonts/type1/public/amsf
+onts/cm/cmsy10.pfb><<home>/scoop/apps/miktex/current/texmfs/install/fon
+ts/type1/public/amsfonts/cm/cmsy6.pfb><<home>/scoop/apps/miktex/current
+/texmfs/install/fonts/type1/public/amsfonts/cm/cmsy8.pfb><<home>/scoop/
 apps/miktex/current/texmfs/install/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C
 :/Users/echo_/scoop/apps/miktex/current/texmfs/install/fonts/type1/public/amsfo
 nts/symbols/msbm10.pfb>
