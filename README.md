@@ -38,7 +38,8 @@ python -m pytest tests/
 | Area | Location | Notes |
 |---|---|---|
 | Main driver | `run_lqg_anec_analysis.py` | Command-line analysis runs |
-| Source | `src/` | Model code, including the warp-bubble optimiser in `src/warp_bubble_optimizer/` |
+| Source | `src/` | Model code |
+| Warp-bubble optimiser | `warp_bubble_optimizer/` | Optimiser used for the warp-bubble comparison |
 | Polymer and ghost-EFT studies | `non_abelian_*.py`, `automated_ghost_eft_scanner.py`, `platinum_road_*.py` | Exploratory studies from earlier phases |
 | Results | `results/`, `results_final/`, `demo_results/`, `*.json`, `*.csv` | Outputs from earlier runs; re-run to reproduce |
 | Docs | `docs/` and the top-level `*_SUMMARY.md` files | Historical status reports; treat their claims as unverified |
